@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12
+cython>=3.0
+pyworld>=0.3.4
+praat-parselmouth>=0.4.3
+pandas>=2.0
+streamlit>=1.35
