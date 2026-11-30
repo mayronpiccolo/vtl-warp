@@ -1,3 +1,5 @@
+**Live app:** <https://vtl-warp.streamlit.app> · **Repo:** <https://github.com/mayronpiccolo/vtl-warp>
+
 # vtl_warp — vocal-tract-length warp of the vocal line in mixed recordings
 
 Separates the vocal from a real, mixed music recording, scales its spectral
@@ -81,7 +83,7 @@ automatically; `pyworld` compiles from source on first build (a few minutes).
 Embed on your own website:
 
 ```html
-<iframe src="https://<app-name>.streamlit.app/?embed=true"
+<iframe src="https://vtl-warp.streamlit.app/?embed=true"
         width="100%" height="1000" style="border:none;"></iframe>
 ```
 
